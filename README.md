@@ -18,7 +18,7 @@
 - 🌐 My networking base (OSPF, VLAN segmentation, DHCP, TCP/IP) helps me think about how attacks move and how to contain them
 - 🔍 Every project below has a **live demo or a written case file**, not just code
 - 🤝 Open to cybersecurity internships and collaboration on security projects
-- 📫 fidia.batool18@gmail.com · [Portfolio](https://fidia-batool-portfolio.vercel.app/)
+- 📫 vendelduver17@gmail.com · [Portfolio](https://fidia-batool-portfolio.vercel.app/)
 
 <br clear="right">
 
