@@ -13,7 +13,7 @@
 
 <img align="right" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" width="250px">
 
-- 🏫 I'm a `2nd Year` **BSc Software Engineering** student at the University of Lahore (Expected 2028)
+- 🏫 I'm a `3rd Year` **BSc Software Engineering** student at the University of Lahore (Expected 2028)
 - 🌐 I love using networking & databases as a solution for every infrastructure `problem`
 - 💻 I build real networks in `Cisco Packet Tracer` — OSPF, VLANs, DHCP/DNS, the works
 - 🎓 I'm currently learning `Cloud Security` and SOC / blue-team workflows
